@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1C1917;
+  --color-on-primary: #FAF8F5;
+  --color-surface: #FAF8F5;
+  --color-on-surface: #1C1917;
+  --color-on-surface-muted: #736A63;
+  --color-surface-container: #F3EFE9;
+  --color-on-surface-container: #1C1917;
+  --color-surface-card: #FFFFFF;
+  --color-on-surface-card: #1C1917;
+  --color-accent: #B89655;
+  --color-on-accent: #1C1917;
+  --color-accent-bronze: #9A7B47;
+  --color-on-accent-bronze: #171717;
+  --color-blush-tint: #EAE0DA;
+  --color-on-blush-tint: #1C1917;
+  --color-success: #2E5A44;
+  --color-on-success: #FFFFFF;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-outline: #D8CFC2;
+  --color-outline-variant: #E8E1D5;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Cormorant Garamond", Georgia, serif;
+  --font-title: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  --spacing-section: 56px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color-scheme: light;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

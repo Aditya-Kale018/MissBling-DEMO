@@ -1,0 +1,2 @@
+Make this look as a realistic e commerce website set up everything the add to card thing the checkout payment and all 
+all that you can do to make it working but without a backend just frontend and basic backend not realistic payments and all  You can hotlink images from the html
