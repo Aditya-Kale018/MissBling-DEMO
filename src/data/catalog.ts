@@ -1,42 +1,47 @@
-import { CategoryDivision, CustomerReview, InstagramLook, OrderRecord, Product } from '../types/store';
+import {
+  CategoryDivision,
+  CustomerReview,
+  InstagramLook,
+  LookbookPlate,
+  OrderRecord,
+  Product,
+} from '../types/store';
 
-export const HERO_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrDSxSkDk3BTPQCZBS2nkhxDiRV2tyzOc4yKfTCI_npBv50AR0N02TNzHGcNHjjTV8AR2yM9Woymhc2vOIy701Vio5EfzPtkhbz54u93OOuA1It5k-dW5Sj8VqwhKkCNejGN5GkMq42TAiJU7hNJBwxaq-GS_u_lfLNZ7ZJQ54lT-cBjgjHVMsxZXedDxsMsT353TH79vGVXs8CHMj6iUw7bOZYAF85fHCbaAEVmS9ROmbmzK_gTcTOg';
+export const HERO_IMAGE = '/src/assets/images/hero_editorial_jewellery_1797505514371.jpg';
+export const STORY_IMAGE = '/src/assets/images/atelier_story_tray_1797505513213.jpg';
 
-export const STORY_IMAGE =
-  'https://lh3.googleusercontent.com/aida/ALJJyrDLzfYA-qQl5unpjVxgKNiso0vAWDWahN6aOODMvHj8VDVsQwp1QWDMtJeK_q7JyAdufI3XPN-rfjW0lX4Z9YBETRLOXroyvb_w9xF9Sus-Ff-qfK-kZg6VowXLtDfUYXr2WRXeAlWqSig64RrjIL4hxCaYYHybjthCAwvKQV-h1acUUSqBxJPBI2pwBEP0sVP-ZxH4_HFwNkAFbS6JBXYWtgVvDrwYjh9xHxiGGwjbXiRRpqNeeRS-_cy9uQ';
+const IMG_PEARL_DROP = '/src/assets/images/earrings_pearl_drop_1797505512591.jpg';
+const IMG_RINGS_CUFF = '/src/assets/images/rings_solitaire_cuff_1797505512397.jpg';
+const IMG_NECKLACE_CHOKER = '/src/assets/images/necklace_layered_choker_1797505513672.jpg';
+const IMG_HAIR_CLAW = '/src/assets/images/hair_ribbon_claw_1797505513166.jpg';
 
 export const CATEGORY_DIVISIONS: CategoryDivision[] = [
   {
     id: 'Earrings',
     title: 'Earrings',
     subtitle: '100+ Styles',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrA0Pu6m2ImKYAJqZvxbCAleHsXyg1zRnnOh0mKTcaNKdbpnFm2yN-uzy5cXyxkT47LAreaZHgYJGId0sbXqfHlE6Qz2Dog25ysZDfwg-ZaQA__RscItOmAy-3f0KWbXbK3nVw9thGdeWnKftYJEIKSEpNoGZ1VjEg0-AKYEg5KItVAfE4bJOtioVV3TIXIGoVTuYc46QyvPrmvyxeKQWBgC41bocd-xQFpGjIKrGqJxREE7Qn7I',
+    image: IMG_PEARL_DROP,
     alt: '18K gold-plated pearl drop earrings',
   },
   {
     id: 'Rings',
     title: 'Rings',
     subtitle: '100+ Styles',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCXgBrVt3QFKqB5kCjmSU8Jd4gtsGMFoUmYorLGnkgM4cFOoJEwMNSJKD0giqz2Pn1Gbc7-TBEul7Wdkkh38gkHd58O_1_sBsGEQlXXOiDm1KSYOFbRnj8cAo8r3Phx1z_LZ4Xm-1DFCHgEz0pAnS8zH-T3tivEKZb4CoMqVVq6mHO9480BJ6MBcwGUrVe21orqHNnqJ_NOM8iBbRo8J7jmH3xYbtFVZnBtFjCBuXqWHYgL',
+    image: IMG_RINGS_CUFF,
     alt: 'Minimalist stacked gold-plated rings',
   },
   {
     id: 'Neck Pieces',
     title: 'Neck Pieces',
     subtitle: '100+ Styles',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCiOP1wF8tMqVFPzb23cLDLOZHAjHGBLtXHhduBfgJs7KZWtnnfMD2IcgaEZxgzYvbI8RkBDm-uQGBs-2Bykre0zEjkOOCYRU6wGx8ARnXv_pdsl76ik4XPjFKlyMQn6vJwYuyqBrcIkADGTDSlE2fMrUzC0LLLV14Dm61EjQdNLgtYvlAMt17mSwGkT959FULr7zzcXOW3f0Jva8O0nrjWUwlKAamh-_zY2OQ0GKYd1Znzr83WuWYB',
+    image: IMG_NECKLACE_CHOKER,
     alt: 'Layered gold-plated herringbone necklace',
   },
   {
     id: 'Hair Accessories',
     title: 'Hair Accessories',
     subtitle: '100+ Styles',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrA1xi93_VOdnhj2B0hVtTIVBqC335MvnzCpdzWpHeGqlNg34pYk-qBj-PG73llJxnjqAFecFLUSsUZNR-hvhVeHvUlI5escDIHEiTgfnX7wsa48uiqZTh9_gJDtcY8MOAJOsCNUE4igsb9crjAphBs9d1Co0ctx4F8DcZNZBjCc23YOiQ6ospSbJHMnFQrYtIcLXaVeAWjEZ9OD5ciWzJhgV0-32oYUqcpvCDb4QYYw9w',
+    image: IMG_HAIR_CLAW,
     alt: 'Sculpted brushed gold hair claw clip',
   },
 ];
@@ -52,8 +57,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 168,
     newestRank: 8,
     badge: 'Bestseller',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAcqhWBv2HdHNbCF-K-2fNcs9ESkV7tOeaJBBdq7LAFzpz35sbU4V0-onDsuy5yIwsSUeOWU6nPJs5KPci73zFA19XSw1y4VdIsmWWqF-sXbS6zPaKX4Jyt5nl88oId9cu0BR0d9eXcqY4jAbW7S2pyVTBv7jlk82I-nzpLIupaIKiikF_64ZGwP_96p6ERs4UT8Gz7MiJ_tKthKr9LXWf3hgZXOPRT0ccO_I3p0eVPMH7T-Ranit2u',
+    image: IMG_PEARL_DROP,
     alt: 'Seoul Pearl Drop Earrings',
     finishes: [
       { name: '18K Gold Plated', swatchHex: '#B89655', borderHex: '#1C1917' },
@@ -80,8 +84,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 98,
     newestRank: 6,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAxdJuZZUh7Uui64ZjRKeTMHXdEQQEy_vBe61aj_sNhA6r0TCPSZgNMmt_p2PF_LQgEqW7BpmwE8aOwCIHs29UYPFd3AaEscn5N8PC4VsfcyWJSVCURYdOzGarmET7YYeYIVRc0l__M2DKiauDXwKYeQbFko7IevrYbYg3GpbGjvTriQ3T7sbBtpMOrpWQymJny617XM7yEPpBSyBs1EiZZ1xZS9gH4hg0aVy0JOLn3O-oWbA',
+    image: STORY_IMAGE,
     alt: 'Sona Sculpted Croissant Hoops',
     finishes: [
       { name: '18K Gold Plated', swatchHex: '#B89655', borderHex: '#1C1917' },
@@ -109,8 +112,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 74,
     newestRank: 7,
     badge: 'New',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDgvZfaJ_bXzHEQ-bm6ls8L3d7CAkQs_s6_jLyZjyi0ujiX4phs60OmiVQhvG8_jEqJ10EFVVITFc0VZMbA6rBKe5InkHQjV-3RGnQv3BcVU_EOna43gHexkqBsa5739A6htyJo7k9CL0l8hyl-Rjuvu1ifFsu6ri1jCcR1iulk2XHiJP-_HPfVxfCM8BJA9N5KG6lcnLu08ULduokb79T_cJ8XNXv5pGl_31HS8jNf9kUZtxbsvycBV9PmLyw',
+    image: IMG_RINGS_CUFF,
     alt: 'Tara Emerald Solitaire Ring',
     finishes: [
       { name: '18K Gold Plated', swatchHex: '#B89655', borderHex: '#1C1917' },
@@ -139,8 +141,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 119,
     newestRank: 5,
     badge: 'Bestseller',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAs5UdxCpyu8n8AL5-iUSJOxekriuhbTo86Tq8gqwLv6tel5Cdp5PfvvinRtq5geyqskoxPNyZNVK1H1hU6gEShfXBEN1tTN-ZhPd60WKi9QOwfOu21XGpPEU0vD4Zl6F1n_W5iQ7f-acqJguKChYBavUZplBz3mOHR_U9l09dTJ_wo4qP5C0woCd6Fw-V4Bv0eXnjL0fRFdXbdVNnq1ZHYNgrOwLcbdooUX3XCwI7eoXTPY8oLTC6h8o8DRRzonw',
+    image: IMG_NECKLACE_CHOKER,
     alt: 'Aurelia Two-Tier Coin Necklace',
     finishes: [
       { name: '18K Gold Plated', swatchHex: '#B89655', borderHex: '#1C1917' },
@@ -169,8 +170,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 94,
     newestRank: 4,
     badge: 'Seoul Drop',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrD-xJcovpGgKXjFwOS1NKeP2q56ad0Y6oM6xIT2zvirMJ418h_X9_bdyFIR7qHcVb5SlADT5Ox7BVwWeR5S8pZf093q1jtFFZDt79IEFLOfzdHXeVBpBySLSuu54WGH5F9KlzqyiAO6CDEfQgGWC8JWxllXnSgkPhmvy6xx3wDmkujVl1Mojf9Ulbd92zXj1Fn95M2LWKF2NDOpFvZ0G0s2a64JNqp4miwgVFEocpwRBmV9MShuaHOIoA',
+    image: IMG_HAIR_CLAW,
     alt: 'Minimalist Ribbon Claw Clip',
     finishes: [
       { name: 'Brushed Champagne Gold', swatchHex: '#B89655', borderHex: '#1C1917' },
@@ -197,8 +197,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.9,
     reviewCount: 112,
     newestRank: 3,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrC7GMYNnaaHQsX8aPnIjSPfGf_2siJ5ymCfg7at6sFZsx3SVFNnJ7w4stqt96vzWgYnz0-HlI6RLzdnDDon0OGQBOAQgwgfzOFXpFxfwyGBtZ-Uz9yU0fPARIx16ADvjbBD1c_Zp7njLDrz4c9tQjaYKSvUnQCLDBDh69lT9lw2f3v-3oQvupCxJmmffcyP9VZlGWRbjrjceyudu9KL0jBzmkBshxYNtEtQTTfBUV2J6CC8yt31ghnK',
+    image: STORY_IMAGE,
     alt: 'Hana Minimalist Bow Studs',
     finishes: [
       { name: '18K Gold Plated', swatchHex: '#B89655', borderHex: '#1C1917' },
@@ -225,8 +224,7 @@ export const PRODUCTS: Product[] = [
     rating: 4.8,
     reviewCount: 53,
     newestRank: 2,
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrCALpRyJB692qIotxvL0BmCuRZgi3_eaR7cUYxABBJtCCORqF75ULZs-Xav-HRtMd-ugoPEbcPE2UJItRUf-B_p909jj4LrXCy0bwpepYbezyYNwaND59q4Fhg7OgpmnjZPekZURDfX4WEeHiQA13-2cEXpaykk8iV1GPwAkmqOPt917GhIkS8_nLfOthXJctsgmNFQa6vWgomwcj_CezD9PX_4jLBYg46OH1ogMscJ95Xjuhg',
+    image: IMG_RINGS_CUFF,
     alt: 'Zoya Sculpted Cuff',
     finishes: [
       { name: '18K Gold Plated', swatchHex: '#B89655', borderHex: '#1C1917' },
@@ -255,8 +253,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 64,
     newestRank: 1,
     badge: 'Evening Edit',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrD6UIlwRgV6pqHi92W9NQGbZROcXPCXK2eQR6WDoReWZSfbg6-roYsrDK1nayPOYD1io8iwOYEvI_usvCJB22TgoqfFUzCS4gle71fbSerx0O7O-DX3hNruIBDZs58j3NfbE5c2njG8PJGtH9ipBcTmGJtq_MggfpDZovu3CXecNg-VFT9sfDkR9TYuQt9vgJjrCcbcsMQ0T0l_LGGVKTS9Dv2L2wHKDTCQfEXxKa_o72rkm5w',
+    image: IMG_NECKLACE_CHOKER,
     alt: 'Sora Pearl & Gold Choker',
     finishes: [
       { name: '18K Gold Plated', swatchHex: '#B89655', borderHex: '#1C1917' },
@@ -285,8 +282,7 @@ export const PRODUCTS: Product[] = [
     reviewCount: 142,
     newestRank: 9,
     badge: 'Heritage Edit',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrAGemWJTNWrFmDunAH25CAp7y1uhEVhla-knX8dAvJOHEeMXdaE0wqyV8KH4zIxAIFmr9r4dVUEJSpDA81tizKGFqiuRjWd_EPF33ifRsAXBsdk3xsNCh6_im16sqQnMENXWMQeY9uNwsoN2rPqGjD13ygwXkXG8EiACkbQCyQeBNE0sPVCsW-gkifIskWAovASkXTKHhVS3qQjrrZhRAnSuhDkPKai5BGipMv1hAgrvPC13ixesU6Q',
+    image: HERO_IMAGE,
     alt: 'Noor Crescent Chandbali',
     finishes: [
       { name: 'Champagne Gold', swatchHex: '#B89655', borderHex: '#1C1917' },
@@ -314,8 +310,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
     rating: 5,
     quote:
       'Feather-light on the ears even after an eight-hour Diwali dinner. The champagne gold tone looks indistinguishable from fine gold.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDLSP-u3mheaPeb2kGVDvns4XUDzXZH3I6jngbZw8W3YvSeMld_frO5QA_eaOVfu5QrCdwhepEid85UZIaSrtRnxVPUicF2UsVhw60QnlYNwWuxgPW5U51Nu1Mzpvk_uGHLQgd_VvcDNtXyKGzJbihlUSqPdJtQw5Ur8_Tzxs2m_l4t00tZ6O4wCD6nLIMG29eZVdkVMZxdTvmlyGe7rP42w41KiCxS7vvNtw_CkvHoziPwLSRG',
+    image: HERO_IMAGE,
     alt: 'Ananya S. wearing Noor Chandbali earrings',
     productId: 'noor-crescent-chandbali',
   },
@@ -326,8 +321,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
     rating: 5,
     quote:
       'I wear the Tara Solitaire Ring and Zoya Cuff to work every day. Zero tarnishing even in humid weather, and the packaging felt so thoughtful.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrBNiF7OiKSTQSrzaB4ZaWMSwsffSGD_6LVsjT4tFz-La6bFH9Jdvsa2e9eT_0SBnUovvDzQNpY8JqQzInSReybn5yH1jOFumcUwil4RzoWH80k-hxsxjlqw5Qx4FgjldItf-HxV6DTuj_jlYcMSLGkvroJN99-IJvxujTPh83mIqlEm2yXk7Iqktp6LXhXYYHGhKeltOM-MC7R4UltXpkb92-imywnpTJa8ltS6jGfx4OLt1JGN',
+    image: IMG_RINGS_CUFF,
     alt: 'Rhea Kapoor wearing Miss Bling stacked rings and cuff',
     productId: 'tara-emerald-solitaire-ring',
   },
@@ -338,8 +332,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
     rating: 5,
     quote:
       'Ordered on Tuesday and received it in Bengaluru by Thursday with live WhatsApp updates. Pairs effortlessly with both sarees and blazers.',
-    image:
-      'https://lh3.googleusercontent.com/aida/ALJJyrDgM1MQHU91wiw3MEoV080ihp5Q485wRGX4QO3en3JW-m-9M73bdWSiZVNCrbPFu6-bfq1piFyKOHxtISimSOJmx7kNbha4nKF5ejUdjaW2Kpb3nROhKsY3h5ekTl371-sxnQKzpRCEmvHC1wrKmD9aywAr1m9Lw6XQRucr2QxXnECBNsWHk-73EaBm9ntLtZ43DXZOZ9W_BeG2dZVrcn5dOQ8tUNORi50gaVA3D4htWEGSXuGf',
+    image: IMG_NECKLACE_CHOKER,
     alt: 'Meera Nair wearing Aurelia Layered Necklace',
     productId: 'aurelia-two-tier-necklace',
   },
@@ -348,28 +341,28 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
 export const INSTAGRAM_LOOKS: InstagramLook[] = [
   {
     id: 'ig-1',
-    image: CATEGORY_DIVISIONS[0].image,
+    image: IMG_PEARL_DROP,
     alt: 'Instagram look — Pearl drop earrings',
     productId: 'seoul-pearl-drop-earrings',
     handleTag: '@missbling · Seoul Pearl Drop',
   },
   {
     id: 'ig-2',
-    image: CATEGORY_DIVISIONS[2].image,
+    image: IMG_NECKLACE_CHOKER,
     alt: 'Instagram look — Layered necklace',
     productId: 'aurelia-two-tier-necklace',
     handleTag: '@missbling · Aurelia Layered Chain',
   },
   {
     id: 'ig-3',
-    image: CATEGORY_DIVISIONS[1].image,
+    image: IMG_RINGS_CUFF,
     alt: 'Instagram look — Stacked rings',
     productId: 'tara-emerald-solitaire-ring',
     handleTag: '@missbling · Tara Solitaire Ring',
   },
   {
     id: 'ig-4',
-    image: CATEGORY_DIVISIONS[3].image,
+    image: IMG_HAIR_CLAW,
     alt: 'Instagram look — Gold hair claw',
     productId: 'minimalist-ribbon-claw-clip',
     handleTag: '@missbling · Ribbon Claw Clip',
@@ -417,8 +410,7 @@ export const DEMO_ORDERS: OrderRecord[] = [
         name: 'Noor Crescent Chandbali',
         category: 'Earrings',
         price: 1899,
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrAGemWJTNWrFmDunAH25CAp7y1uhEVhla-knX8dAvJOHEeMXdaE0wqyV8KH4zIxAIFmr9r4dVUEJSpDA81tizKGFqiuRjWd_EPF33ifRsAXBsdk3xsNCh6_im16sqQnMENXWMQeY9uNwsoN2rPqGjD13ygwXkXG8EiACkbQCyQeBNE0sPVCsW-gkifIskWAovASkXTKHhVS3qQjrrZhRAnSuhDkPKai5BGipMv1hAgrvPC13ixesU6Q',
+        image: HERO_IMAGE,
         finish: 'Champagne Gold',
         qty: 1,
       },
@@ -427,8 +419,7 @@ export const DEMO_ORDERS: OrderRecord[] = [
         name: 'Minimalist Ribbon Claw Clip',
         category: 'Hair Accessories',
         price: 699,
-        image:
-          'https://lh3.googleusercontent.com/aida/ALJJyrD-xJcovpGgKXjFwOS1NKeP2q56ad0Y6oM6xIT2zvirMJ418h_X9_bdyFIR7qHcVb5SlADT5Ox7BVwWeR5S8pZf093q1jtFFZDt79IEFLOfzdHXeVBpBySLSuu54WGH5F9KlzqyiAO6CDEfQgGWC8JWxllXnSgkPhmvy6xx3wDmkujVl1Mojf9Ulbd92zXj1Fn95M2LWKF2NDOpFvZ0G0s2a64JNqp4miwgVFEocpwRBmV9MShuaHOIoA',
+        image: IMG_HAIR_CLAW,
         finish: 'Brushed Champagne Gold',
         qty: 1,
       },
@@ -446,7 +437,10 @@ export const DEMO_ORDERS: OrderRecord[] = [
   },
 ];
 
-export const PROMO_CODES: Record<string, { type: 'percent' | 'flat'; value: number; minOrder: number; label: string }> = {
+export const PROMO_CODES: Record<
+  string,
+  { type: 'percent' | 'flat'; value: number; minOrder: number; label: string }
+> = {
   SEOUL10: { type: 'percent', value: 10, minOrder: 999, label: '10% off Seoul Edit' },
   BLING500: { type: 'flat', value: 500, minOrder: 2499, label: '₹500 off orders ₹2,499+' },
   FESTIVE15: { type: 'percent', value: 15, minOrder: 2999, label: '15% off Festive Edit' },
@@ -455,8 +449,6 @@ export const PROMO_CODES: Record<string, { type: 'percent' | 'flat'; value: numb
 export function formatINR(amount: number): string {
   return '₹' + Math.round(amount).toLocaleString('en-IN');
 }
-
-import type { LookbookPlate } from '../types/store';
 
 export const LOOKBOOK_PLATES: LookbookPlate[] = [
   {
@@ -481,7 +473,7 @@ export const LOOKBOOK_PLATES: LookbookPlate[] = [
     artDirection: '316L Titanium & Freshwater Pearl',
     stylingNote:
       'Organic baroque pearls suspended from mirror-polished 18K gold links—celebrating natural irregularity and luminous skin-tone warmth.',
-    image: CATEGORY_DIVISIONS[0].image,
+    image: IMG_PEARL_DROP,
     alt: '18K gold-plated pearl drop earrings editorial still life',
     featuredProductIds: ['seoul-pearl-drop-earrings', 'hana-bow-studs'],
   },
@@ -494,7 +486,7 @@ export const LOOKBOOK_PLATES: LookbookPlate[] = [
     artDirection: 'Micro-Set AAAAA Zirconia',
     stylingNote:
       'Razor-thin bands paired with an emerald-cut solitaire and fluid sculptural cuff—engineered to layer without bulk.',
-    image: CATEGORY_DIVISIONS[1].image,
+    image: IMG_RINGS_CUFF,
     alt: 'Minimalist stacked gold-plated rings editorial frame',
     featuredProductIds: ['tara-emerald-solitaire-ring', 'zoya-sculpted-cuff'],
   },
@@ -507,7 +499,7 @@ export const LOOKBOOK_PLATES: LookbookPlate[] = [
     artDirection: 'Tangle-Free Dual Clasp',
     stylingNote:
       'Liquid-smooth herringbone links draped beside a satin-finish coin medallion—crafted to frame open collars and silk drapes.',
-    image: CATEGORY_DIVISIONS[2].image,
+    image: IMG_NECKLACE_CHOKER,
     alt: 'Layered gold-plated herringbone necklace editorial portrait',
     featuredProductIds: ['aurelia-two-tier-necklace', 'sora-pearl-choker'],
   },
@@ -520,7 +512,7 @@ export const LOOKBOOK_PLATES: LookbookPlate[] = [
     artDirection: 'High-Tension Alloy Casting',
     stylingNote:
       'Fluid ribbon silhouettes cast in brushed champagne brass to elevate everyday updos with gallery-grade restraint.',
-    image: CATEGORY_DIVISIONS[3].image,
+    image: IMG_HAIR_CLAW,
     alt: 'Sculpted brushed gold hair claw clip editorial close-up',
     featuredProductIds: ['minimalist-ribbon-claw-clip'],
   },

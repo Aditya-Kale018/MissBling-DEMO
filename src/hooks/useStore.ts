@@ -34,6 +34,13 @@ function buildInitialCart(): CartItem[] {
   }).filter((item): item is CartItem => item !== null);
 }
 
+function normalizeCartItems(items: CartItem[]): CartItem[] {
+  return items.map((item) => {
+    const fresh = PRODUCTS.find((p) => p.id === item.productId);
+    return fresh ? { ...item, image: fresh.image } : item;
+  });
+}
+
 function safeLoad<T>(key: string, fallback: T): T {
   try {
     const raw = window.localStorage.getItem(key);
@@ -45,7 +52,9 @@ function safeLoad<T>(key: string, fallback: T): T {
 }
 
 export function useStore() {
-  const [cart, setCart] = useState<CartItem[]>(() => safeLoad(STORAGE_KEYS.cart, buildInitialCart()));
+  const [cart, setCart] = useState<CartItem[]>(() =>
+    normalizeCartItems(safeLoad(STORAGE_KEYS.cart, buildInitialCart()))
+  );
   const [wishlistIds, setWishlistIds] = useState<string[]>(() =>
     safeLoad(STORAGE_KEYS.wishlist, INITIAL_WISHLIST_IDS)
   );
@@ -53,7 +62,10 @@ export function useStore() {
     safeLoad(STORAGE_KEYS.recent, DEFAULT_RECENTLY_VIEWED_IDS)
   );
   const [orders, setOrders] = useState<OrderRecord[]>(() =>
-    safeLoad(STORAGE_KEYS.orders, DEMO_ORDERS)
+    safeLoad(STORAGE_KEYS.orders, DEMO_ORDERS).map((order) => ({
+      ...order,
+      items: normalizeCartItems(order.items),
+    }))
   );
   const [promoCode, setPromoCode] = useState<string>('');
   const [giftWrap, setGiftWrap] = useState<boolean>(false);
