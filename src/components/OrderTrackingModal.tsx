@@ -24,9 +24,9 @@ export function OrderTrackingModal({
   onClose,
 }: OrderTrackingModalProps) {
   const [tab, setTab] = useState<AccountTab>(initialTab);
-  const [lookupId, setLookupId] = useState<string>(initialOrderId || orders[0]?.orderId || 'MB-2026-8419');
+  const [lookupId, setLookupId] = useState<string>(initialOrderId || orders[0]?.orderId || 'JD-2026-8419');
   const [activeOrderId, setActiveOrderId] = useState<string>(
-    initialOrderId || orders[0]?.orderId || 'MB-2026-8419'
+    initialOrderId || orders[0]?.orderId || 'JD-2026-8419'
   );
 
   useEffect(() => {
@@ -122,7 +122,7 @@ export function OrderTrackingModal({
                   Live Order Tracking
                 </h2>
                 <p className="font-body text-[13px] text-on-surface-muted mt-1">
-                  Enter your Miss Bling order ID to view real-time studio and courier milestones.
+                  Enter your Jewel Demo order ID to view real-time studio and courier milestones.
                 </p>
               </div>
 
@@ -131,7 +131,7 @@ export function OrderTrackingModal({
                   type="text"
                   value={lookupId}
                   onChange={(e) => setLookupId(e.target.value)}
-                  placeholder="e.g. MB-2026-8419"
+                  placeholder="e.g. JD-2026-8419"
                   aria-label="Order ID"
                   className="flex-1 px-3.5 py-2.5 rounded bg-surface-card border border-outline font-mono text-[13px] uppercase text-on-surface focus:border-accent focus:outline-none"
                 />
@@ -231,7 +231,7 @@ export function OrderTrackingModal({
                     Order not found
                   </p>
                   <p className="font-body text-[13px] text-on-surface-muted mt-1">
-                    Try <span className="font-mono">{orders[0]?.orderId || 'MB-2026-8419'}</span>{' '}
+                    Try <span className="font-mono">{orders[0]?.orderId || 'JD-2026-8419'}</span>{' '}
                     or switch to My Orders to select a recent order.
                   </p>
                 </div>
@@ -247,7 +247,7 @@ export function OrderTrackingModal({
                     My Orders &amp; Store Summary
                   </h2>
                   <p className="font-body text-[13px] text-on-surface-muted mt-1">
-                    Your recent purchases and current Miss Bling studio catalog count.
+                    Your recent purchases and current Jewel Demo studio catalog count.
                   </p>
                 </div>
                 <p className="font-body text-[12px] text-on-surface-muted tabular-nums">

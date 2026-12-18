@@ -10,11 +10,11 @@ import {
 import { CartItem, OrderRecord, Product } from '../types/store';
 
 const STORAGE_KEYS = {
-  cart: 'miss_bling_cart_v1',
-  wishlist: 'miss_bling_wishlist_v1',
-  recent: 'miss_bling_recent_v1',
-  orders: 'miss_bling_orders_v1',
-  newsletter: 'miss_bling_newsletter_v1',
+  cart: 'jewel_demo_cart_v1',
+  wishlist: 'jewel_demo_wishlist_v1',
+  recent: 'jewel_demo_recent_v1',
+  orders: 'jewel_demo_orders_v1',
+  newsletter: 'jewel_demo_newsletter_v1',
 };
 
 function buildInitialCart(): CartItem[] {

@@ -13,7 +13,7 @@ export function InstagramSection({ onSelectProduct, onNotify }: InstagramSection
       <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-9 pb-5 border-b border-outline-variant">
         <div>
           <span className="font-label text-[11px] font-semibold uppercase tracking-[0.18em] text-accent-bronze">
-            06 · Journal &amp; Community · @missbling
+            06 · Journal &amp; Community · @jeweldemo
           </span>
           <h2 className="font-headline text-[30px] leading-[36px] sm:text-[42px] sm:leading-[48px] font-medium text-on-surface mt-1.5">
             Shop Our Instagram
@@ -21,7 +21,7 @@ export function InstagramSection({ onSelectProduct, onNotify }: InstagramSection
         </div>
         <button
           type="button"
-          onClick={() => onNotify('Following @missbling — tag #MissBlingIndia to be featured')}
+          onClick={() => onNotify('Following @jeweldemo — tag #JewelDemoIndia to be featured')}
           className="inline-flex items-center gap-2 px-5 py-2.5 rounded border border-primary text-on-surface font-label text-[12px] font-medium uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-colors duration-150 self-start sm:self-auto"
         >
           Follow on Instagram

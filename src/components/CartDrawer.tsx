@@ -243,12 +243,12 @@ export function CartDrawer({
                   <button
                     type="button"
                     onClick={() => {
-                      setPromoInput('BLING500');
-                      onApplyPromo('BLING500');
+                      setPromoInput('JEWEL500');
+                      onApplyPromo('JEWEL500');
                     }}
                     className="font-mono underline hover:text-on-surface"
                   >
-                    BLING500
+                    JEWEL500
                   </button>
                 </div>
                 {promoCode && promoResult.label && (

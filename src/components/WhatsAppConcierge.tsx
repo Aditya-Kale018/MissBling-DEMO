@@ -40,7 +40,7 @@ export function WhatsAppConcierge({ onOpenTracking }: WhatsAppConciergeProps) {
         <div className="w-[320px] sm:w-[340px] rounded-md bg-surface-card border border-outline shadow-2xl overflow-hidden">
           <div className="px-4 py-3 bg-success text-on-success flex items-center justify-between">
             <div>
-              <p className="font-title text-[14px] font-semibold">Miss Bling Concierge</p>
+              <p className="font-title text-[14px] font-semibold">Jewel Demo Concierge</p>
               <p className="font-body text-[11px] opacity-90">Styling &amp; WhatsApp order help</p>
             </div>
             <button
@@ -91,7 +91,7 @@ export function WhatsAppConcierge({ onOpenTracking }: WhatsAppConciergeProps) {
                 e.preventDefault();
                 if (!customMsg.trim()) return;
                 setSentNote(
-                  `Message queued for concierge@missbling.in: "${customMsg.trim()}". Our Mumbai styling desk replies within 15 minutes.`
+                  `Message queued for concierge@jeweldemo.in: "${customMsg.trim()}". Our Mumbai styling desk replies within 15 minutes.`
                 );
                 setCustomMsg('');
               }}
@@ -102,7 +102,7 @@ export function WhatsAppConcierge({ onOpenTracking }: WhatsAppConciergeProps) {
                 value={customMsg}
                 onChange={(e) => setCustomMsg(e.target.value)}
                 placeholder="Ask a styling question..."
-                aria-label="Ask Miss Bling concierge"
+                aria-label="Ask Jewel Demo concierge"
                 className="flex-1 px-3 py-2 rounded bg-surface-card border border-outline text-[12px] text-on-surface focus:border-accent focus:outline-none"
               />
               <button

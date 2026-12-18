@@ -73,7 +73,7 @@ export function Navbar({
               href="#top"
               className="font-headline text-[22px] sm:text-[28px] font-semibold tracking-wider text-on-surface uppercase whitespace-nowrap shrink-0"
             >
-              MISS BLING
+              JEWEL DEMO
             </a>
           </div>
 

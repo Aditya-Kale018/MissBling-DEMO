@@ -30,7 +30,7 @@ export function TrustAndFooter({
     e.preventDefault();
     if (!email.trim() || !email.includes('@')) return;
     try {
-      window.localStorage.setItem('miss_bling_newsletter_v1', email.trim());
+      window.localStorage.setItem('jewel_demo_newsletter_v1', email.trim());
     } catch {
       // ignore
     }
@@ -100,7 +100,7 @@ export function TrustAndFooter({
         <div className="max-w-[1360px] mx-auto px-4 sm:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-on-primary/15">
           <div className="lg:col-span-4 flex flex-col gap-4">
             <span className="font-headline text-[28px] font-semibold tracking-wider uppercase text-on-primary">
-              MISS BLING
+              JEWEL DEMO
             </span>
             <p className="font-body text-[13px] leading-[20px] text-on-primary/75 max-w-sm">
               Modern Indian demi-fine jewellery crafted for effortless luxury. Sign up for private
@@ -181,15 +181,15 @@ export function TrustAndFooter({
             <h3 className="font-label text-[12px] font-semibold uppercase tracking-wider text-accent mb-1">
               Studio &amp; Social
             </h3>
-            <p className="font-body text-[13px] text-on-primary/80">concierge@missbling.in</p>
+            <p className="font-body text-[13px] text-on-primary/80">concierge@jeweldemo.in</p>
             <p className="font-body text-[13px] text-on-primary/80">Bandra West, Mumbai 400050</p>
-            <p className="font-body text-[13px] text-on-primary/80">Instagram: @missbling</p>
+            <p className="font-body text-[13px] text-on-primary/80">Instagram: @jeweldemo</p>
           </div>
         </div>
 
         <div className="max-w-[1360px] mx-auto px-4 sm:px-8 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="font-body text-[12px] text-on-primary/65">
-            © 2026 Miss Bling Jewellery Pvt. Ltd. All rights reserved.
+            © 2026 Jewel Demo Jewellery Pvt. Ltd. All rights reserved.
           </p>
           <div className="flex flex-wrap items-center gap-2 font-label text-[11px] text-on-primary/85">
             <span className="inline-flex items-center px-2.5 py-1 rounded border border-on-primary/25 bg-on-primary/5">

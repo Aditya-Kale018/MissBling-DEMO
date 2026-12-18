@@ -58,7 +58,7 @@ export function WishlistDrawer({
               <Heart className="w-10 h-10 text-on-surface-muted" strokeWidth={1.5} />
               <p className="font-headline text-[22px] text-on-surface">No saved pieces yet</p>
               <p className="font-body text-[13px] text-on-surface-muted max-w-xs">
-                Tap the heart icon on any Miss Bling piece to curate your personal edit.
+                Tap the heart icon on any Jewel Demo piece to curate your personal edit.
               </p>
             </div>
           ) : (

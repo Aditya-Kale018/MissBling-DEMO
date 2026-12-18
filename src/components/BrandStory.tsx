@@ -21,8 +21,8 @@ export function BrandStory({ onSelectProduct, onOpenLookbook }: BrandStoryProps)
         <div className="lg:col-span-7 overflow-hidden rounded-md border border-outline-variant bg-surface-container min-h-[360px]">
           <SafeImage
             src={STORY_IMAGE}
-            alt="Miss Bling Korean jewellery atelier tray"
-            fallbackLabel="Miss Bling Seoul Atelier Craftsmanship"
+            alt="Jewel Demo Korean jewellery atelier tray"
+            fallbackLabel="Jewel Demo Seoul Atelier Craftsmanship"
             className="w-full h-full max-h-[500px] object-cover transition-transform duration-500 hover:scale-105"
           />
         </div>
@@ -35,7 +35,7 @@ export function BrandStory({ onSelectProduct, onOpenLookbook }: BrandStoryProps)
           </h2>
           <p className="font-body text-[15px] leading-[26px] text-on-surface-muted max-w-prose text-pretty">
             From dainty Seoul-inspired pearl drops to sculptural bow clips and stackable rings,
-            every Miss Bling piece is anti-tarnish sealed for humid Indian weather and effortless
+            every Jewel Demo piece is anti-tarnish sealed for humid Indian weather and effortless
             day-to-evening sparkle.
           </p>
 

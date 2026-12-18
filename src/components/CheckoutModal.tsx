@@ -175,7 +175,7 @@ export function CheckoutModal({
 
     window.setTimeout(() => {
       const randomNum = Math.floor(1000 + Math.random() * 9000);
-      const orderId = `MB-2026-${randomNum}`;
+      const orderId = `JD-2026-${randomNum}`;
       let paymentDetail = 'Cash / UPI on Delivery';
       if (paymentMethod === 'UPI') paymentDetail = `${upiApp} (${upiId})`;
       if (paymentMethod === 'CARD') paymentDetail = `Card ending ${cardNumber.slice(-4)}`;
@@ -233,7 +233,7 @@ export function CheckoutModal({
         <div className="px-6 py-4 border-b border-outline-variant bg-surface-card flex items-center justify-between">
           <div className="flex items-center gap-3">
             <span className="font-headline text-[22px] font-semibold tracking-wider uppercase text-on-surface">
-              MISS BLING
+              JEWEL DEMO
             </span>
             <span className="text-on-surface-muted" aria-hidden="true">
               ·
@@ -779,7 +779,7 @@ export function CheckoutModal({
                             <UpiQrMatrix className="w-24 h-24" />
                           </div>
                           <p className="font-mono text-[11px] text-on-surface mt-2">
-                            missbling@hdfcbank
+                            jeweldemo@hdfcbank
                           </p>
                           <button
                             type="button"
@@ -847,7 +847,7 @@ export function CheckoutModal({
                     <div className="rounded-md bg-gradient-to-br from-primary via-[#292421] to-[#3B3126] text-on-primary p-5 border border-accent/35 shadow-md flex flex-col justify-between min-h-[148px]">
                       <div className="flex items-center justify-between">
                         <span className="font-headline text-[16px] tracking-widest uppercase text-accent">
-                          MISS BLING PRIVÉ
+                          JEWEL DEMO PRIVÉ
                         </span>
                         <div className="flex items-center gap-2">
                           {detectedNetwork === 'visa' && <VisaLogo className="h-4 w-auto text-on-primary" />}
@@ -973,7 +973,7 @@ export function CheckoutModal({
                       <p className="font-semibold">Cash or UPI QR on Delivery (+₹49 handling fee)</p>
                       <p className="text-on-surface-muted mt-1">
                         Pay {formatINR(grandTotal)} in cash or scan the courier&apos;s UPI QR when
-                        your Miss Bling parcel arrives at {pincode || 'your address'}.
+                        your Jewel Demo parcel arrives at {pincode || 'your address'}.
                       </p>
                     </div>
                     <UpiMark className="h-4 w-auto text-on-surface shrink-0 mt-0.5" />

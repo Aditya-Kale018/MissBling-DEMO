@@ -22,8 +22,8 @@ export function HeroSection({
       <section className="relative w-full min-h-[560px] lg:min-h-[650px] flex items-center overflow-hidden bg-primary">
         <SafeImage
           src={HERO_IMAGE}
-          alt="Model wearing Miss Bling 18K gold-plated crescent earrings and layered necklace"
-          fallbackLabel="Miss Bling — Seoul-Chic Demi-Fine Jewellery"
+          alt="Model wearing Jewel Demo 18K gold-plated crescent earrings and layered necklace"
+          fallbackLabel="Jewel Demo — Seoul-Chic Demi-Fine Jewellery"
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/82 to-primary/35" />

@@ -153,7 +153,7 @@ export const PRODUCTS: Product[] = [
     craftDetails: [
       'Dual-chain single-clasp design prevents mid-day tangling',
       'Sweat-proof and perfume-safe anti-tarnish sealing',
-      '2-inch custom extender with Miss Bling tag',
+      '2-inch custom extender with Jewel Demo tag',
     ],
     material: '316L Stainless Steel, 18K Gold PVD',
     weight: '9.4g',
@@ -322,7 +322,7 @@ export const CUSTOMER_REVIEWS: CustomerReview[] = [
     quote:
       'I wear the Tara Solitaire Ring and Zoya Cuff to work every day. Zero tarnishing even in humid weather, and the packaging felt so thoughtful.',
     image: IMG_RINGS_CUFF,
-    alt: 'Rhea Kapoor wearing Miss Bling stacked rings and cuff',
+    alt: 'Rhea Kapoor wearing Jewel Demo stacked rings and cuff',
     productId: 'tara-emerald-solitaire-ring',
   },
   {
@@ -344,28 +344,28 @@ export const INSTAGRAM_LOOKS: InstagramLook[] = [
     image: IMG_PEARL_DROP,
     alt: 'Instagram look — Pearl drop earrings',
     productId: 'seoul-pearl-drop-earrings',
-    handleTag: '@missbling · Seoul Pearl Drop',
+    handleTag: '@jeweldemo · Seoul Pearl Drop',
   },
   {
     id: 'ig-2',
     image: IMG_NECKLACE_CHOKER,
     alt: 'Instagram look — Layered necklace',
     productId: 'aurelia-two-tier-necklace',
-    handleTag: '@missbling · Aurelia Layered Chain',
+    handleTag: '@jeweldemo · Aurelia Layered Chain',
   },
   {
     id: 'ig-3',
     image: IMG_RINGS_CUFF,
     alt: 'Instagram look — Stacked rings',
     productId: 'tara-emerald-solitaire-ring',
-    handleTag: '@missbling · Tara Solitaire Ring',
+    handleTag: '@jeweldemo · Tara Solitaire Ring',
   },
   {
     id: 'ig-4',
     image: IMG_HAIR_CLAW,
     alt: 'Instagram look — Gold hair claw',
     productId: 'minimalist-ribbon-claw-clip',
-    handleTag: '@missbling · Ribbon Claw Clip',
+    handleTag: '@jeweldemo · Ribbon Claw Clip',
   },
 ];
 
@@ -392,7 +392,7 @@ export const INITIAL_WISHLIST_IDS: string[] = [
 
 export const DEMO_ORDERS: OrderRecord[] = [
   {
-    orderId: 'MB-2026-8419',
+    orderId: 'JD-2026-8419',
     createdAt: '2026-12-15T10:30:00.000Z',
     customerName: 'Ananya Sharma',
     phone: '+91 98204 51290',
@@ -442,7 +442,7 @@ export const PROMO_CODES: Record<
   { type: 'percent' | 'flat'; value: number; minOrder: number; label: string }
 > = {
   SEOUL10: { type: 'percent', value: 10, minOrder: 999, label: '10% off Seoul Edit' },
-  BLING500: { type: 'flat', value: 500, minOrder: 2499, label: '₹500 off orders ₹2,499+' },
+  JEWEL500: { type: 'flat', value: 500, minOrder: 2499, label: '₹500 off orders ₹2,499+' },
   FESTIVE15: { type: 'percent', value: 15, minOrder: 2999, label: '15% off Festive Edit' },
 };
 

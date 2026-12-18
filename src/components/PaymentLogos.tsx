@@ -241,7 +241,7 @@ export function UpiQrMatrix({ className = 'w-28 h-28' }: { className?: string })
       <rect x="100" y="94" width="10" height="16" fill="#1C1917" />
       <rect x="68" y="106" width="16" height="4" fill="#1C1917" />
 
-      {/* Center Miss Bling Gold Medallion + UPI Accent */}
+      {/* Center Jewel Demo Gold Medallion + UPI Accent */}
       <rect x="44" y="44" width="32" height="32" rx="6" fill="#FAF8F5" stroke="#B89655" strokeWidth="2" />
       <path d="M53 66L58.5 54H62L56.5 66H53Z" fill="#097939" />
       <path d="M58 66L63.5 54H67L61.5 66H58Z" fill="#F37021" />
